@@ -4,7 +4,6 @@ function exercise(exName) {
   };
 }
 
-// Usage:
 console.log(exercise("Running")());  
 console.log(exercise("Swimming")());
 console.log(exercise("Dancing")());
